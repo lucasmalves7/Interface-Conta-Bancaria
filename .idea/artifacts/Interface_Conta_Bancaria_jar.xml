@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Interface Conta Bancaria:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Interface_Conta_Bancaria_jar</output-path>
+    <root id="archive" name="Interface Conta Bancaria.jar">
+      <element id="module-output" name="Interface Conta Bancaria" />
+    </root>
+  </artifact>
+</component>
